@@ -1,0 +1,1 @@
+XAML Styler options are available by navigating to **Tools → Options → XAML Styler**
