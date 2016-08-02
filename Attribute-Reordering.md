@@ -25,7 +25,7 @@ Defines attribute ordering rule groups. Each string element is one group. Use ',
 ```
 
 ####First Line Attributes (Pre-Release)####
-Defines a list of attributes which should always appear on the same line as the element's start tag. [Attribute reordering](https://github.com/grochocki/XamlMagic/wiki/Attribute-Reordering/_edit#enable-attribute-reordering) must be enabled for this setting to take effect.
+Defines a list of attributes which should always appear on the same line as the element's start tag. [Attribute reordering](#enable-attribute-reordering) must be enabled for this setting to take effect.
 
 *Default Value: None*
 
