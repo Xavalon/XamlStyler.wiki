@@ -9,7 +9,9 @@ Special characters (e.g., &) are preserved.
 ###Whitespace###
 "Significant whitespace" is respected. In other words, to prevent the rendering of unexpected spaces, newlines will not be added to \<Run /\> if it is immediately followed by another element.
 #####Significant Whitespace between \<Run /\>#####
+![Significant Whitespace Example](http://imgur.com/5xhqnM9.png)
 #####No Whitespace between \<Run /\>#####
+![No Whitespace Example](http://imgur.com/zeYjCRg.png)
 
 ###Indentation###
 XAML Styler respects Visual Studio's indentation settings. You can change these options at **Tools → Options → Text Editor → XAML → Tabs**.
