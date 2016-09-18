@@ -1,10 +1,10 @@
 ####Attribute Indentation####
-Defines the number of spaces that attributes are indented, on elements with more than one line of attributes. A value of 0 means to align with the first attribute.
+Defines the number of spaces that attributes are indented on elements with more than one line of attributes. A value of 0 will align indentation with the first attribute.
 
 *Default Value: 0*
 
 ####Attribute Indentation Style####
-Defines how attributes are indented after Element indentation has been applied. Options: Mixed (tabs, if using them, then spaces), Spaces (always use spaces).
+Defines how attributes are indented. Options: Mixed (tabs, if using them, then spaces), Spaces (always use spaces).
 
 *Default Value: Spaces*
 
