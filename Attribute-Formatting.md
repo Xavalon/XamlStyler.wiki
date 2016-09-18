@@ -43,6 +43,11 @@ Defines a list of elements whose attributes should not be broken across lines.
 
 ![Newline Exemption Elements](http://i.imgur.com/zAxuabQ.png)
 
+####Remove Design-Time References####
+Defines whether design-time references automatically added to new pages and controls should be removed.
+
+*Default Value: false*
+
 ####Separate By Groups####
 Defines whether attributes belonging to different rule groups should be put on separate lines, while, if possible, keeping attributes in the same group on the same line.
 
