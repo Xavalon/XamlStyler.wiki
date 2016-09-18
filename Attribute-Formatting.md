@@ -1,3 +1,13 @@
+####Attribute Indentation####
+Defines the number of spaces that attributes are indented, on elements with more than one line of attributes. A value of 0 means to align with the first attribute.
+
+*Default Value: 0*
+
+####Attribute Indentation Style####
+Defines how attributes are indented after Element indentation has been applied. Options: Mixed (tabs, if using them, then spaces), Spaces (always use spaces).
+
+*Default Value: Spaces*
+
 ####Attribute Tolerance####
 Defines the maximum number of attributes allowed on a single line. If the number of attributes exceeds this value, XAML Styler will break the attributes up across multiple lines. A value of less than 1 means always break up the attributes. 
 
