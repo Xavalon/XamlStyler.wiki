@@ -10,18 +10,17 @@ Defines attribute ordering rule groups. Each string element is one group. Use ',
 
 *Default Value:*
 ```html
-"x:Class*",
+"x:Class",
 "xmlns, xmlns:x",
 "xmlns:*",
 "x:Key, Key, x:Name, Name, x:Uid, Uid, Title",
 "Grid.Row, Grid.RowSpan, Grid.Column, Grid.ColumnSpan, Canvas.Left, Canvas.Top, Canvas.Right, Canvas.Bottom",
 "Width, Height, MinWidth, MinHeight, MaxWidth, MaxHeight",
 "Margin, Padding, HorizontalAlignment, VerticalAlignment, HorizontalContentAlignment, VerticalContentAlignment, Panel.ZIndex",
-"Style, Background, Foreground, Fill, BorderBrush, BorderThickness, Stroke, StrokeThickness, Opacity",
-"FontFamily, FontSize, LineHeight, FontWeight, FontStyle, FontStretch",
 "*:*, *",
 "PageSource, PageIndex, Offset, Color, TargetName, Property, Value, StartPoint, EndPoint",
-"mc:Ignorable, d:IsDataSource, d:LayoutOverrides, d:IsStaticText"
+"mc:Ignorable, d:IsDataSource, d:LayoutOverrides, d:IsStaticText",
+"Storyboard.*, From, To, Duration"
 ```
 
 ####First Line Attributes (Pre-Release)####
