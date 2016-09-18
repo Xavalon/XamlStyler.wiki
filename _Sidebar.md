@@ -9,7 +9,6 @@
  - [[Miscellaneous|Miscellaneous]]
  - [[Thickness Formatting|Thickness Formatting]]
  - [[XAML Styler Configuration|XAML Styler Configuration]]
-- [[Import/Export Settings]]
 - [[External Configurations|External Configurations]]
 - [[Script Integration|Script Integration]]
  - [[Git Hook|Git Hook]]
