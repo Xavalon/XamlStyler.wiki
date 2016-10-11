@@ -13,7 +13,7 @@ You can bypass execution of this hook with `git commit --no-verify`.
 XSTYLER_PATH=
 
 # Define path to XAML Styler configuration
-XSTYKER_CONFIG=
+XSTYLER_CONFIG=
 
 # Define path to copy original XAML files as backup
 BACKUP_PATH=~/Documents/XamlStyler/Backup
