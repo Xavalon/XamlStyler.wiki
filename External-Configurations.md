@@ -42,6 +42,5 @@ Default Configuration:
     "ThicknessAttributes": "Margin, Padding, BorderThickness, ThumbnailClipMargin",
     "FormatOnSave": true,
     "CommentPadding": 2,
-    "IndentSize": 2
 }
 ```
