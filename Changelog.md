@@ -1,4 +1,4 @@
-[Changelogs for versions 2.3 and newer](https://github.com/Xavalon/XamlStyler/releases)
+**[Version 2.3 and newer](https://github.com/Xavalon/XamlStyler/releases)**  
 
 **Version ﻿2.2**  
 \- Adds Option to Remove Design-Time References  
