@@ -1,6 +1,8 @@
 The power of XAML Styler is also wrapped in a small executable that can be integrated into build scripts, git commit templates, and more. Xstyler.exe is built on top of the same styling engine that powers the Visual Studio plugin, and can be configured by specifying an [external configuration](https://github.com/Xavalon/XamlStyler/wiki/External-Configurations).
 
-[![NuGet version](https://badge.fury.io/nu/XamlStyler.Console.svg)](https://badge.fury.io/nu/XamlStyler.Console)
+[![NuGet version](https://badge.fury.io/nu/XamlStyler.Console.svg)](https://badge.fury.io/nu/XamlStyler.Console) 
+
+Standalone Download: [XamlStyler.Console-2.3.0.zip](https://github.com/Xavalon/XamlStyler/releases/download/v2.3/XamlStyler.Console-2.3.0.zip)
 
 ####Basic Usage####
 ```sh
