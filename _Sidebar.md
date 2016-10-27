@@ -12,6 +12,7 @@
 - [[External Configurations|External Configurations]]
 - [[Script Integration|Script Integration]]
  - [[PowerShell|PowerShell]]
+ - [[Command Prompt|Command Prompt]]
  - [[Git Bash|Git Bash]]
  - [[Git Hook|Git Hook]]
 - [[Change Log|Change Log]]
