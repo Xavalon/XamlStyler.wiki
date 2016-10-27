@@ -5,3 +5,5 @@ The power of XAML Styler is also wrapped in a small executable that can be integ
 - [[Command Prompt|Command Prompt]] - Running xstyler.exe from Windows Command Prompt.
 - [[Git Bash|Git Bash]] - Running xstyler.exe from Git Bash.
 - [[Git Hook|Git Hook]] - Integrate with your commit process to ensure XAML files are formatted before getting checked in.
+
+<sub>**Have a useful recipe?** *Let us know, and we will add it to the Wiki for others to use in their projects.*</sub>
