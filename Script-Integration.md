@@ -2,6 +2,11 @@ The power of XAML Styler is also wrapped in a small executable that can be integ
 
 [![NuGet version](https://badge.fury.io/nu/XamlStyler.Console.svg)](https://badge.fury.io/nu/XamlStyler.Console)
 
+####Basic Usage####
+```sh
+./xstyler.exe -f "MainPage.xaml" -c "Config.json"
+```
+
 ####Examples####
 - [[PowerShell|PowerShell]] - Running xstyler.exe from Windows PowerShell.
 - [[Command Prompt|Command Prompt]] - Running xstyler.exe from Windows Command Prompt.
