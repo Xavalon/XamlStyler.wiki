@@ -15,4 +15,4 @@
  - [[Command Prompt|Command Prompt]]
  - [[Git Bash|Git Bash]]
  - [[Git Hook|Git Hook]]
-- [[Change Log|Change Log]]
+- [[Changelog|Changelog]]
