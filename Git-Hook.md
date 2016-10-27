@@ -57,3 +57,4 @@ git diff --cached --name-only --diff-filter=ACM  | grep -e '\.xaml$' | \
     exit 0
 }
 ```
+<sub>**Have a useful recipe?** *Let us know, and we will add it to the Wiki for others to use in their projects.*</sub>
