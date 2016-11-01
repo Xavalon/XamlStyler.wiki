@@ -10,6 +10,7 @@ Default Configuration:
     "NewlineExemptionElements": "RadialGradientBrush, GradientStop, LinearGradientBrush, ScaleTransfom, SkewTransform, RotateTransform, TranslateTransform, Trigger, Condition, Setter",
     "SeparateByGroups": false,
     "AttributeIndentation": 0,
+    // Mixed = 0, Spaces = 1
     "AttributeIndentationStyle": 1,
     "RemoveDesignTimeReferences":  false,
     "EnableAttributeReordering": true,
@@ -31,13 +32,17 @@ Default Configuration:
     "PutEndingBracketOnNewLine": false,
     "RemoveEndingTagOfEmptyElement": true,
     "SpaceBeforeClosingSlash": true,
+    // Default = 0, Always = 1, Never = 2
     "RootElementLineBreakRule": 0,
+    // None = 0, First = 1, Last = 2
     "ReorderVSM": 2,
     "ReorderGridChildren": false,
     "ReorderCanvasChildren": false,
+    // None = 0, Property = 1, TargetName = 2, TargetNameThenProperty = 3
     "ReorderSetters": 0,
     "FormatMarkupExtension": true,
     "NoNewLineMarkupExtensions": "x:Bind, Binding",
+    // None = 0, Space = 1, Comma = 2
     "ThicknessSeparator": 2,
     "ThicknessAttributes": "Margin, Padding, BorderThickness, ThumbnailClipMargin",
     "FormatOnSave": true,
