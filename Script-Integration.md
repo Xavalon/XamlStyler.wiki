@@ -9,6 +9,24 @@ Standalone Download: [XamlStyler.Console-2.3.0.zip](https://github.com/Xavalon/X
 ./xstyler.exe -f "MainPage.xaml" -c "Config.json"
 ```
 
+####Help####
+````sh
+XAML Styler #.#.#.#
+Copyright c Xavalon 2016
+
+  -f, --files       Required. XAML files to process.
+
+  -c, --config      JSON file containing XAML Styler settings configuration.
+
+  -i, --ignore      (Default: False) Ignore XAML file type check and process
+                    all files.
+
+  -l, --loglevel    (Default: Default) Levels in order of increasing detail:
+                    None, Minimal, Default, Verbose, Debug
+
+  --help            Display this help screen.
+```
+
 ####Examples####
 - [[PowerShell|PowerShell]] - Running xstyler.exe from Windows PowerShell.
 - [[Command Prompt|Command Prompt]] - Running xstyler.exe from Windows Command Prompt.
