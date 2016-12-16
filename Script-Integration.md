@@ -27,6 +27,8 @@ Copyright c Xavalon 2016
   --help            Display this help screen.
 ```
 
+Note: xstyler.exe cannot detect Visual Studio indentation options (see [Indent Size](https://github.com/Xavalon/XamlStyler/wiki/External-Configurations#indent-size) for more information).
+
 ####Examples####
 - [[PowerShell|PowerShell]] - Running xstyler.exe from Windows PowerShell.
 - [[Command Prompt|Command Prompt]] - Running xstyler.exe from Windows Command Prompt.
