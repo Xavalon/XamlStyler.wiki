@@ -32,6 +32,7 @@ Note: xstyler.exe cannot detect Visual Studio indentation options (see [Indent S
 ####Examples####
 - [[PowerShell|PowerShell]] - Running xstyler.exe from Windows PowerShell.
 - [[Command Prompt|Command Prompt]] - Running xstyler.exe from Windows Command Prompt.
+- [[Batch File|Batch File]] - Batch process XAML files in your projects.
 - [[Git Bash|Git Bash]] - Running xstyler.exe from Git Bash.
 - [[Git Hook|Git Hook]] - Integrate with your commit process to ensure XAML files are formatted before getting checked in.
 
