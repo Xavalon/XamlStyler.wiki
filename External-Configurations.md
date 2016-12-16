@@ -53,7 +53,7 @@ XAML Styler (plugin only) detects and uses Visual Studio indent options by d
 
 Example:
 ```json
-"CommentPadding": 2
+"IndentSize": 2
 ```
 
 ####Default Configuration Options####
