@@ -13,6 +13,7 @@
 - [[Script Integration|Script Integration]]
  - [[PowerShell|PowerShell]]
  - [[Command Prompt|Command Prompt]]
+ - [[Batch File|Batch File]]
  - [[Git Bash|Git Bash]]
  - [[Git Hook|Git Hook]]
 - [[Changelog|Changelog]]
