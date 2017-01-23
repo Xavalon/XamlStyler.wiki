@@ -12,19 +12,23 @@ Standalone: [XamlStyler.Console-3.0.0.zip](https://github.com/Xavalon/XamlStyler
 ####Help####
 ````sh
 XAML Styler #.#.#.#
-Copyright c Xavalon 2016
+Copyright (c) Xavalon 2016
 
-  -f, --files       Required. XAML files to process.
+  -f, --file         XAML file to process (supports comma-separated list).
 
-  -c, --config      JSON file containing XAML Styler settings configuration.
+  -d, --directory    Directory to process XAML files in.
 
-  -i, --ignore      (Default: False) Ignore XAML file type check and process
-                    all files.
+  -c, --config       JSON file containing XAML Styler settings configuration.
 
-  -l, --loglevel    (Default: Default) Levels in order of increasing detail:
-                    None, Minimal, Default, Verbose, Debug
+  -i, --ignore       (Default: False) Ignore XAML file type check and process
+                     all files.
 
-  --help            Display this help screen.
+  -r, --recursive    (Default: False) Recursively process specified directory.
+
+  -l, --loglevel     (Default: Default) Levels in order of increasing detail:
+                     None, Minimal, Default, Verbose, Debug
+
+  --help             Display this help screen.
 ```
 
 _Note: xstyler.exe cannot detect Visual Studio indentation options (see [Indent Size](https://github.com/Xavalon/XamlStyler/wiki/External-Configurations#indent-size) for more information)._
