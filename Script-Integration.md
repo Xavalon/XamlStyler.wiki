@@ -9,6 +9,10 @@ Standalone: [XamlStyler.Console-3.0.0.zip](https://github.com/Xavalon/XamlStyler
 ./xstyler.exe -f "MainPage.xaml" -c "Config.json"
 ```
 
+```sh
+./xstyler.exe -r -d "C:\Solution\" -c "Config.json"
+```
+
 ####Help####
 ````sh
 XAML Styler #.#.#.#
