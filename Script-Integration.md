@@ -2,7 +2,7 @@ The power of XAML Styler is also wrapped in a small executable that can be integ
 
 [![NuGet version](https://badge.fury.io/nu/XamlStyler.Console.svg)](https://badge.fury.io/nu/XamlStyler.Console) 
 
-Standalone Download: [XamlStyler.Console-2.3.0.zip](https://github.com/Xavalon/XamlStyler/releases/download/v2.3/XamlStyler.Console-2.3.0.zip)
+Standalone: [XamlStyler.Console-3.0.0.zip](https://github.com/Xavalon/XamlStyler/releases/download/3.0/XamlStyler.Console-3.0.0.zip)
 
 ####Basic Usage####
 ```sh
