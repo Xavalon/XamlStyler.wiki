@@ -1,4 +1,8 @@
-A valid XAML Styler configuration is a JSON file with one or more configuration options specified. Below is a complete external configuration that contains the default values. Set the [External Configuration File](XAML-Styler-Configuration#external-configuration-file) option to the file path containing the JSON configuration. This path can be a local or network location.
+A valid XAML Styler configuration is a JSON file with one or more configuration options specified. Below is a complete external configuration that contains the default values.
+
+Set the [External Configuration File](XAML-Styler-Configuration#external-configuration-file) option to the file path containing the JSON configuration. This path can be a local or network location.
+
+Alternatively, put your external configuration inside a "Settings.XamlStyler" file in any directory up through your solution directory and this configuration will take precedence. XAML Styler will respect the first configuration file it finds in the folder up-hierarchy, so it is possible to have separate configurations for different projects or subdirectories.
 
 #### Default Configuration
 ```json
