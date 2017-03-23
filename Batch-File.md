@@ -1,4 +1,4 @@
-#####Batch File Processing of all XAML files#####
+##### Batch File Processing of all XAML files
 1) Capture all XAML files.
 ```bat
 C:\>dir /S /B *.xaml > allxaml.bat
