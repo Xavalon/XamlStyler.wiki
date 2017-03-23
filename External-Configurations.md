@@ -62,22 +62,22 @@ Example:
 
 #### Default Configuration Options
 * AttributeIndentationStyle
- * Mixed = 0
- * Spaces = 1
+  * Mixed = 0
+  * Spaces = 1
 * RootElementLineBreakRule
- * Default = 0
- * Always = 1
- * Never = 2
+  * Default = 0
+  * Always = 1
+  * Never = 2
 * ReorderVSM
- * None = 0
- * First = 1
- * Last = 2
+  * None = 0
+  * First = 1
+  * Last = 2
 * ReorderSetters
- * None = 0
- * Property = 1
- * TargetName = 2
- * TargetNameThenProperty = 3
+  * None = 0
+  * Property = 1
+  * TargetName = 2
+  * TargetNameThenProperty = 3
 * ThicknessSeparator
- * None = 0
- * Space = 1
- * Comma = 2
+  * None = 0
+  * Space = 1
+  * Comma = 2
