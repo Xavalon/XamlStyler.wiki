@@ -1,6 +1,6 @@
 A valid XAML Styler configuration is a JSON file with one or more configuration options specified. Below is a complete external configuration that contains the default values. Set the [External Configuration File](XAML-Styler-Configuration#external-configuration-file) option to the file path containing the JSON configuration. This path can be a local or network location.
 
-####Default Configuration####
+#### Default Configuration
 ```json
 {
     "AttributesTolerance": 2,
@@ -45,7 +45,7 @@ A valid XAML Styler configuration is a JSON file with one or more configuration 
 }
 ```
 
-####Indent Size####
+#### Indent Size
 XAML Styler (plugin only) detects and uses Visual Studio indent options by default. However, since xstyler.exe runs independently of Visual Studio, we are unable to detect those options. If you want to override the default behavior for either the plugin or xstyler.exe, you can set an extra property "IndentSize" in an external configuration.
 
 *Default Value (plugin): Visual Studio options*  
@@ -56,7 +56,7 @@ Example:
 "IndentSize": 2
 ```
 
-####Default Configuration Options####
+#### Default Configuration Options
 * AttributeIndentationStyle
  * Mixed = 0
  * Spaces = 1
