@@ -1,14 +1,14 @@
-###Usage###
+### Usage
 Right-click with any file and select "Format XAML" to format your XAML source code.
 
 ![Context Menu](http://i.imgur.com/gCcNuIS.png)
 
-###Special Characters###
+### Special Characters
 Special characters (e.g., &) are preserved.
 
-###Whitespace###
+### Whitespace
 "Significant whitespace" is respected. In other words, to prevent the rendering of unexpected spaces, newlines will not be added to \<Run /\> if it is immediately followed by another element.
-#####Significant Whitespace between \<Run /\>#####
+##### Significant Whitespace between \<Run /\>
 ![Significant Whitespace Example](http://imgur.com/5xhqnM9.png)
 ```xml
 <TextBlock>
@@ -16,7 +16,7 @@ Special characters (e.g., &) are preserved.
     <Run Text="B" />
 </TextBlock>
 ```
-#####No Whitespace between \<Run /\>#####
+##### No Whitespace between \<Run /\>
 ![No Whitespace Example](http://imgur.com/zeYjCRg.png)
 ```xml
 <TextBlock>
@@ -24,12 +24,12 @@ Special characters (e.g., &) are preserved.
 </TextBlock>
 ```
 
-###Indentation###
+### Indentation
 XAML Styler respects Visual Studio's indentation settings. You can change these options at **Tools → Options → Text Editor → XAML → Tabs**.
 
 ![Visual Studio Tab Settings](http://imgur.com/eed0V0C.png)
 
-###Import/Export Settings###
+### Import/Export Settings
 XAML Styler intergrates with Visual Studio's *Import and Export Settings Wizzard*.
 
 ![Visual Studio Import/Export Settings](http://imgur.com/ZLC7cYX.png)
