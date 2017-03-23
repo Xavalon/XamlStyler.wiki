@@ -33,7 +33,7 @@ Copyright (c) Xavalon 2016
                      None, Minimal, Default, Verbose, Debug
 
   --help             Display this help screen.
-```
+````
 
 _Note: xstyler.exe cannot detect Visual Studio indentation options (see [Indent Size](https://github.com/Xavalon/XamlStyler/wiki/External-Configurations#indent-size) for more information)._
 
