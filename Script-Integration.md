@@ -4,7 +4,7 @@ The power of XAML Styler is also wrapped in a small executable that can be integ
 
 Standalone: [XamlStyler.Console-3.0.0.zip](https://github.com/Xavalon/XamlStyler/releases/download/3.0/XamlStyler.Console-3.0.0.zip)
 
-####Basic Usage####
+#### Basic Usage
 ```sh
 ./xstyler.exe -f "MainPage.xaml" -c "Config.json"
 ```
@@ -13,7 +13,7 @@ Standalone: [XamlStyler.Console-3.0.0.zip](https://github.com/Xavalon/XamlStyler
 ./xstyler.exe -r -d "C:\Solution\" -c "Config.json"
 ```
 
-####Help####
+#### Help
 ````sh
 XAML Styler #.#.#.#
 Copyright (c) Xavalon 2016
@@ -37,7 +37,7 @@ Copyright (c) Xavalon 2016
 
 _Note: xstyler.exe cannot detect Visual Studio indentation options (see [Indent Size](https://github.com/Xavalon/XamlStyler/wiki/External-Configurations#indent-size) for more information)._
 
-####Examples####
+#### Examples
 - [[PowerShell|PowerShell]] - Running xstyler.exe from Windows PowerShell.
 - [[Command Prompt|Command Prompt]] - Running xstyler.exe from Windows Command Prompt.
 - [[Batch File|Batch File]] - Batch process XAML files in your projects.
