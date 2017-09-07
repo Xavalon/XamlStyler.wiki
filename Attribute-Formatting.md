@@ -11,7 +11,7 @@ Defines the number of spaces that attributes are indented on elements with more 
  Foreground="Black"
  Text="Attribute Indentation" />
 
- <!-- Attribute Indentation = 0 (default; respects VS settings; effective indentation is 4, unless you change VS settings) -->
+ <!-- Attribute Indentation = 0 (default; effective indentation respects VS settings, which is 4 by default) -->
  <TextBlock
      FontSize="12"
      FontWeight="Bold"
