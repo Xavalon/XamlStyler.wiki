@@ -3,6 +3,36 @@ Defines the number of spaces that attributes are indented on elements with more 
 
 *Default Value: 0*
 
+```xml
+ <!-- Attribute Indentation = -1 (effective indentation is 0) -->
+ <TextBlock
+ FontSize="12"
+ FontWeight="Bold"
+ Foreground="Black"
+ Text="Attribute Indentation" />
+
+ <!-- Attribute Indentation = 0 (default; respects VS settings; effective indentation is 4, unless you change VS settings) -->
+ <TextBlock
+     FontSize="12"
+     FontWeight="Bold"
+     Foreground="Black"
+     Text="Attribute Indentation" />
+
+ <!-- Attribute Indentation = 2 (effective indentation is 2) -->
+ <TextBlock
+   FontSize="12"
+   FontWeight="Bold"
+   Foreground="Black"
+   Text="Attribute Indentation" />
+
+ <!-- Attribute Indentation = 10 (effective indentation is 10) -->
+ <TextBlock
+           FontSize="12"
+           FontWeight="Bold"
+           Foreground="Black"
+           Text="Attribute Indentation" />
+```
+
 #### Attribute Indentation Style
 Defines how attributes are indented. Options: Mixed (tabs, if using them, then spaces), Spaces (always use spaces).
 
