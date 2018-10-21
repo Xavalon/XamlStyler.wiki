@@ -4,7 +4,7 @@ Defines whether to automatically format the active XAML document while saving.
 *Default Value: false*
 
 #### Comment Padding
-Determines the number of spaces a XAML comment should be padded with.
+Determines the number of spaces a XAML single-line comment should be padded with.
 
 *Default Value: 2*
 
