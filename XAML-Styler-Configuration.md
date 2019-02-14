@@ -1,3 +1,8 @@
+#### Search to Drive Root
+When set to true, XAML Styler will look for an external XAML Styler configuration file not only up through your solution directory, but up through the drives root of the current solution so you can share one configuration file through multiple solutions.
+
+*Default Value: false*
+
 #### Reset to Default
 When set to true, all XAML Styler settings will be reset to their defaults.
 
