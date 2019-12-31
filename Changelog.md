@@ -1,5 +1,13 @@
 **[Version 3.1912.* and newer](https://github.com/Xavalon/XamlStyler/releases)**  
 
+**Version ﻿3.2**  
+\- VS2019 support
+\- Package gets loaded dynamically when opening a XAML file  
+\- Bug fixes
+
+**Version ﻿3.1**  
+\- Bug fixes
+
 **Version ﻿3.0**  
 \- Added VS2017 support  
 \- Add right-click option in Xamarin Forms  
