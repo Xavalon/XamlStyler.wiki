@@ -1,4 +1,6 @@
-**[Version 3.1912.* and newer](https://github.com/Xavalon/XamlStyler/releases)**  
+### Please refer to [project releases](https://github.com/Xavalon/XamlStyler/releases) for the latest release notes.
+
+***
 
 **Version ﻿3.2**  
 \- VS2019 support
