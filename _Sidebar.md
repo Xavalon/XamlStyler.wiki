@@ -16,4 +16,4 @@
   - [[Batch File|Batch File]]
   - [[Git Bash|Git Bash]]
   - [[Git Hook|Git Hook]]
-- [[Changelog|Changelog]]
+- [[Release Notes|Changelog]]
