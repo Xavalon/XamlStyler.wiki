@@ -1,4 +1,20 @@
-**[Version 2.3 and newer](https://github.com/Xavalon/XamlStyler/releases)**  
+**[Version 3.1912.* and newer](https://github.com/Xavalon/XamlStyler/releases)**  
+
+**Version ﻿3.0**  
+\- Added VS2017 support  
+\- Add right-click option in Xamarin Forms  
+\- Bug fixes
+
+**Version ﻿2.4**  
+\- Add right-click option in Xamarin Forms  
+\- Bug fixes  
+
+**Version ﻿2.3**  
+\- Added settings per project/solution  
+\- Added [First-Line Attributes option](https://github.com/Xavalon/XamlStyler/wiki/Attribute-Reordering#first-line-attributes)  
+\- Added [command-line utility](https://github.com/Xavalon/XamlStyler/wiki/Script-Integration)  
+\- Changed default settings  
+\- Bug fixes  
 
 **Version ﻿2.2**  
 \- Adds Option to Remove Design-Time References  
