@@ -53,7 +53,7 @@ Alternatively, put your external configuration inside a "Settings.XamlStyler" fi
 XAML Styler (plugin only) detects and uses Visual Studio indent options by default. However, since xstyler.exe runs independently of Visual Studio, we are unable to detect those options. If you want to override the default behavior for either the plugin or xstyler.exe, you can set an extra property "IndentSize" in an external configuration.
 
 *Default Value (plugin): Visual Studio options*  
-*Default Value (xstyler.exe): 2*
+*Default Value (xstyler.exe): 4*
 
 Example:
 ```json
