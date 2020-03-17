@@ -60,6 +60,17 @@ Example:
 "IndentSize": 2
 ```
 
+#### Indent With Tabs
+XAML Styler (plugin only) detects and uses Visual Studio insertTabs setting by default. However, since xstyler.exe runs independently of Visual Studio, we are unable to detect those options. If you want to override the default behavior for either the plugin or xstyler.exe, you can set an extra property "IndentWithTabs" in an external configuration.
+
+*Default Value (plugin): Visual Studio options*  
+*Default Value (xstyler.exe): false*
+
+Example:
+```json
+"IndentWithTabs": true
+````
+
 #### Default Configuration Options
 * AttributeIndentationStyle
   * Mixed = 0
