@@ -29,7 +29,8 @@ Copyright (c) Xavalon 2016
 
   -r, --recursive    (Default: False) Recursively process specified directory.
 
-  -p, --passive      (Default: False) Check files follow proper formatting without making any modifications.
+  -p, --passive      (Default: False) Check files follow proper formatting without
+					 making any modifications.
 
   -l, --loglevel     (Default: Default) Levels in order of increasing detail:
                      None, Minimal, Default, Verbose, Debug
