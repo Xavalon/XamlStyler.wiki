@@ -1,3 +1,8 @@
+#### Automatically save and close documents opened by XAML Styler
+When set to true, XAML Styler will automatically save and close any files it opened when formatting.
+
+*Default Value: true*
+
 #### Format XAML on Save
 Defines whether to automatically format the active XAML document while saving.
 
