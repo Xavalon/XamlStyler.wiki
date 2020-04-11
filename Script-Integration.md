@@ -2,9 +2,28 @@ The power of XAML Styler is also wrapped in a small executable that can be integ
 
 [![NuGet version](https://badge.fury.io/nu/XamlStyler.Console.svg)](https://badge.fury.io/nu/XamlStyler.Console) 
 
-Standalone: [XamlStyler.Console-3.0.0.zip](https://github.com/Xavalon/XamlStyler/releases/download/3.0/XamlStyler.Console-3.0.0.zip)
+### Getting Started
 
-#### Basic Usage
+#### Install as a global tool
+1. Install the XamlStyler.Console as dotnet global tool:
+```
+dotnet tool install --global XamlStyler.Console
+```
+2. Use the command `xstyler` directly in any shell.
+
+#### Install as a local tool
+1. Install XamlStyler.Cosole as dotnet local tool:
+```
+dotnet new tool-manifest
+dotnet tool install XamlStyler.Console
+```
+2. In any shell, use the following commands:
+```
+dotnet tool restore
+dotnet xstyler
+```
+
+### Basic Usage
 ```sh
 ./xstyler.exe -f "MainPage.xaml" -c "Config.json"
 ```
@@ -38,11 +57,9 @@ Copyright (c) Xavalon 2016
   --help             Display this help screen.
 ````
 
-_Note: xstyler.exe cannot detect Visual Studio indentation options (see [Indent Size](https://github.com/Xavalon/XamlStyler/wiki/External-Configurations#indent-size) for more information)._
+_Note: xstyler.exe cannot detect Visual Studio indentation options (see [Indent Size](https://github.com/Xavalon/XamlStyler/wiki/External-Configurations#indent-size) and [Indent with Tabs](https://github.com/Xavalon/XamlStyler/wiki/External-Configurations#indent-with-tabs) for more information)._
 
-#### Examples
-- [[PowerShell|PowerShell]] - Running xstyler.exe from Windows PowerShell.
-- [[Command Prompt|Command Prompt]] - Running xstyler.exe from Windows Command Prompt.
+### Examples
 - [[Batch File|Batch File]] - Batch process XAML files in your projects.
 - [[Git Bash|Git Bash]] - Running xstyler.exe from Git Bash.
 - [[Git Hook|Git Hook]] - Integrate with your commit process to ensure XAML files are formatted before getting checked in.
