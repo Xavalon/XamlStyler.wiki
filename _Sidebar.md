@@ -11,8 +11,6 @@
   - [[XAML Styler Configuration|XAML Styler Configuration]]
 - [[External Configurations|External Configurations]]
 - [[Script Integration|Script Integration]]
-  - [[PowerShell|PowerShell]]
-  - [[Command Prompt|Command Prompt]]
   - [[Batch File|Batch File]]
   - [[Git Bash|Git Bash]]
   - [[Git Hook|Git Hook]]
