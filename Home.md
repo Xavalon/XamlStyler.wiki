@@ -2,7 +2,7 @@ XAML Styler is a visual studio extension, which formats XAML source code by sort
 
 [![VS2019](https://img.shields.io/visual-studio-marketplace/v/TeamXavalon.XAMLStyler.svg?label=Visual%20Studio%202019)](https://marketplace.visualstudio.com/items?itemName=TeamXavalon.XAMLStyler)
 
-[![VSMAC](https://img.shields.io/badge/Visual%20Studio%20for%20Mac%202019-v1.1.5-blue.svg)](http://addins.monodevelop.com/Project/Index/382#)
+[![VSMAC](https://img.shields.io/badge/Visual%20Studio%20for%20Mac%202019-v2.0.1-blue.svg)](http://addins.monodevelop.com/Project/Index/382)
 
 ![JetBrains IntelliJ Plugins](https://img.shields.io/jetbrains/plugin/v/14932-xaml-styler?label=JetBrains%20Rider)
 
