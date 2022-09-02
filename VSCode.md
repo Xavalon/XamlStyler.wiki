@@ -15,7 +15,7 @@ Then in the `keybindings.json`, you can map the task to a key combination:
 {
       "key": "ctrl+shift+a", // This can be your own keybinding of choice
       "command": "workbench.action.tasks.runTask",
-      "args": "xstyler"
+      "args": "xstyler",
       "when": "resourceExtname == '.xaml'"
 }
 ```
