@@ -11,6 +11,7 @@
   - [[XAML Styler Configuration|XAML Styler Configuration]]
 - [[External Configurations|External Configurations]]
 - [[Script Integration|Script Integration]]
+  - [[VSCode|VSCode]]
   - [[Batch File|Batch File]]
   - [[Git Bash|Git Bash]]
   - [[Git Hook|Git Hook]]
