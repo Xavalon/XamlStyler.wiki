@@ -36,3 +36,8 @@ Defines whether attributes should be ordered by name if not determined by a rule
 *Default Value: true*
 
 ![Order Attributes by Name Example](http://i.imgur.com/d3z5sQW.png)
+
+#### Ignore Design-Time Reference Prefix
+Defines whether attributes with the design-time reference namespace prefix are ignored when ordering.
+
+*Default Value: false*
