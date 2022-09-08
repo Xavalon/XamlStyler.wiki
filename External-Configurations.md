@@ -16,6 +16,7 @@ Alternatively, put your external configuration inside a "Settings.XamlStyler" fi
     "AttributeIndentation": 0,
     "AttributeIndentationStyle": 1,
     "RemoveDesignTimeReferences":  false,
+    "IgnoreDesignTimeReferencePrefix": true,
     "EnableAttributeReordering": true,
     "AttributeOrderingRuleGroups": [
         "x:Class",
